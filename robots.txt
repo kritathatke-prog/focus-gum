@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kritathatke-prog.github.io/focus-gum/sitemap.xml
