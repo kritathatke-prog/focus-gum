@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!--
+    BRAND NAME
+    The placeholder brand is the uppercase word FOCUS.
+    This file is where that name is written for the page, the title, and link previews.
+    To rename the brand, replace the exact uppercase word FOCUS in this file
+    (do not change the lowercase repository URL focus-gum).
+    The Thai reading โฟกัส appears in the title and social tags. Change it too
+    if the new name is not pronounced that way.
+    Then refresh the social image and the manifest, which copy the name from
+    the brand meta tag below:
+
+      python3 scripts/render-social-image.py
+
+    Waitlist address: search this file for hello@example.com and replace every one.
+    It is a placeholder. The button only opens the visitor's email app.
+  -->
+  <meta name="brand" content="FOCUS">
+  <title>FOCUS — หมากฝรั่งโฟกัส | กำลังจะเปิดตัว</title>
+  <meta name="description" content="หมากฝรั่งฟังก์ชัน FOCUS ต่อชิ้น: คาเฟอีน 40 มก. และแอล-ธีอะนีน 60 มก. พร้อมวิตามินบี 6 และบี 12 สำหรับนักศึกษา คนทำงาน และเกมเมอร์ กำลังพัฒนา ยังไม่เปิดจำหน่าย">
+  <meta name="application-name" content="FOCUS">
+  <meta name="apple-mobile-web-app-title" content="FOCUS">
+  <meta name="theme-color" content="#F3EEE4">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="index, follow">
+  <meta name="referrer" content="no-referrer">
+  <link rel="canonical" href="https://kritathatke-prog.github.io/focus-gum/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="th_TH">
+  <meta property="og:site_name" content="FOCUS">
+  <meta property="og:title" content="FOCUS — หมากฝรั่งโฟกัส | กำลังจะเปิดตัว">
+  <meta property="og:description" content="หมากฝรั่งฟังก์ชัน FOCUS ต่อชิ้น: คาเฟอีน 40 มก. และแอล-ธีอะนีน 60 มก. พร้อมวิตามินบี 6 และบี 12 สำหรับนักศึกษา คนทำงาน และเกมเมอร์ กำลังพัฒนา ยังไม่เปิดจำหน่าย">
+  <meta property="og:url" content="https://kritathatke-prog.github.io/focus-gum/">
+  <meta property="og:image" content="https://kritathatke-prog.github.io/focus-gum/og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ภาพตัวอย่างแบรนด์ FOCUS หมากฝรั่งฟังก์ชัน คาเฟอีน 40 มิลลิกรัมและแอล-ธีอะนีน 60 มิลลิกรัมต่อชิ้น กำลังจะเปิดตัว">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FOCUS — หมากฝรั่งโฟกัส | กำลังจะเปิดตัว">
+  <meta name="twitter:description" content="หมากฝรั่งฟังก์ชัน FOCUS ต่อชิ้น: คาเฟอีน 40 มก. และแอล-ธีอะนีน 60 มก. พร้อมวิตามินบี 6 และบี 12 สำหรับนักศึกษา คนทำงาน และเกมเมอร์ กำลังพัฒนา ยังไม่เปิดจำหน่าย">
+  <meta name="twitter:image" content="https://kritathatke-prog.github.io/focus-gum/og.png">
+  <meta name="twitter:image:alt" content="ภาพตัวอย่างแบรนด์ FOCUS หมากฝรั่งฟังก์ชัน คาเฟอีน 40 มิลลิกรัมและแอล-ธีอะนีน 60 มิลลิกรัมต่อชิ้น กำลังจะเปิดตัว">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "FOCUS — หมากฝรั่งโฟกัส",
+    "description": "หน้าแนะนำหมากฝรั่งฟังก์ชันที่อยู่ระหว่างพัฒนา ยังไม่เปิดจำหน่าย และยังไม่ได้รับอนุญาตจาก อย.",
+    "inLanguage": "th",
+    "url": "https://kritathatke-prog.github.io/focus-gum/"
+  }
+  </script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">ข้ามไปเนื้อหา</a>
+
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="logo" href="#top">
+        <svg class="mark" viewBox="0 0 32 22" aria-hidden="true" focusable="false">
+          <rect width="32" height="22" rx="6" fill="currentColor"/>
+          <rect x="6" y="6" width="20" height="10" rx="2.2" fill="#F3EEE4"/>
+          <path d="M16 7.2v7.6" stroke="currentColor" stroke-width="1" opacity="0.45"/>
+        </svg>
+        <span class="logo-word" translate="no">FOCUS</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="when-closed">เมนู</span>
+        <span class="when-open">ปิด</span>
+      </button>
+      <nav id="site-nav" data-nav aria-label="ส่วนหลัก">
+        <ul class="nav-list" role="list">
+          <li role="listitem"><a href="#benefits">เหตุผล</a></li>
+          <li role="listitem"><a href="#ingredients">ส่วนประกอบ</a></li>
+          <li role="listitem"><a href="#how">วิธีใช้</a></li>
+          <li role="listitem"><a href="#faq">คำถาม</a></li>
+          <li role="listitem"><a class="btn btn-primary nav-cta" href="#waitlist">รอเปิดตัว</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <noscript>
+    <style>
+      @media (max-width: 899px) {
+        .nav-toggle { display: none !important; }
+        #site-nav {
+          display: block !important;
+          position: static !important;
+          border: 0 !important;
+          box-shadow: none !important;
+          padding: 0 0 0.75rem !important;
+          background: transparent !important;
+        }
+      }
+    </style>
+  </noscript>
+
+  <main id="main">
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">
+            <span class="eyebrow"><span class="nowrap">หมากฝรั่ง</span>ฟังก์ชัน</span>
+            หนึ่งชิ้น<br><span class="nowrap">ไม่ต้อง</span>ถือแก้ว
+          </h1>
+          <p class="lede">
+            <span translate="no">FOCUS</span> ทำมาสำหรับนักศึกษา คนทำงาน และ<span class="nowrap">เกมเมอร์</span>
+            ที่อยากได้ทางเลือกพกง่าย แทนการดื่มกาแฟหรือ<span class="nowrap">เครื่องดื่ม</span><span class="nowrap">ชูกำลัง</span>
+            แต่ละชิ้นมี<span class="nowrap">คาเฟอีน</span> 40 มก. และ<span class="nowrap">แอล-ธีอะนีน</span> 60 มก.
+            พร้อมวิตามินบี 6 และบี 12
+          </p>
+          <ul class="audience" role="list" aria-label="กลุ่มที่ตั้งใจทำไว้">
+            <li role="listitem">นักศึกษา</li>
+            <li role="listitem">คนทำงาน</li>
+            <li role="listitem"><span class="nowrap">เกมเมอร์</span></li>
+          </ul>
+          <div class="notice" role="note">
+            <svg class="notice-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+              <circle cx="10" cy="10" r="8.25" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M10 9v5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="10" cy="6.5" r="0.85" fill="currentColor"/>
+            </svg>
+            <p>
+              <strong>กำลังพัฒนา</strong>
+              การอนุญาตจาก <abbr title="สำนักงานคณะกรรมการอาหารและยา">อย.</abbr> ยังไม่แล้วเสร็จ
+              จึงยังไม่เปิดจำหน่าย หน้านี้ไม่ใช่คำกล่าวอ้างทางการแพทย์
+            </p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="#waitlist">อยากรู้เมื่อเปิดตัว</a>
+            <a class="btn btn-ghost" href="#ingredients">ดูส่วนประกอบต่อชิ้น</a>
+          </div>
+        </div>
+
+        <aside class="specimen" aria-label="ข้อมูลต่อหนึ่งชิ้น">
+          <p class="specimen-kicker" lang="en">Functional gum</p>
+          <div class="gum-stage" aria-hidden="true">
+            <div class="gum"></div>
+          </div>
+          <p class="specimen-brand" translate="no">FOCUS</p>
+          <p class="specimen-en" lang="en">Per piece</p>
+          <dl class="specimen-dose">
+            <div>
+              <dt><span class="nowrap">คาเฟอีน</span></dt>
+              <dd>40 มก.</dd>
+            </div>
+            <div>
+              <dt><span class="nowrap">แอล-ธีอะนีน</span></dt>
+              <dd>60 มก.</dd>
+            </div>
+            <div>
+              <dt>วิตามิน</dt>
+              <dd>บี 6 · บี 12</dd>
+            </div>
+          </dl>
+          <p class="specimen-foot">ต่อ 1 ชิ้น · ยังไม่เปิดจำหน่าย</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="benefits" aria-labelledby="benefits-title">
+      <div class="wrap">
+        <p class="kicker"><span class="kicker-no">01</span> เหตุผล</p>
+        <h2 id="benefits-title">ทำไมเป็น <span class="nowrap">หมากฝรั่ง</span> ไม่ใช่แก้ว</h2>
+        <p class="lede section-lede">
+          ตั้งใจให้เป็นของพกพาที่บอกปริมาณตรงไปตรงมา
+          สำหรับวันที่ไม่อยากชงกาแฟ หรือถือกระป๋อง<span class="nowrap">เครื่องดื่ม</span><span class="nowrap">ชูกำลัง</span>
+        </p>
+        <ol class="reasons" role="list">
+          <li role="listitem">
+            <span class="reason-no" aria-hidden="true">01</span>
+            <h3>พกแล้วใช้ได้เลย</h3>
+            <p>ชิ้นเล็ก พอใส่กระเป๋าเสื้อ หรือกระเป๋าเป้ เคี้ยวได้ระหว่างอ่านหนังสือ เดินทาง ประชุม หรือรอเข้าเกม และ<span class="nowrap">ไม่ต้อง</span>หาที่วางแก้ว</p>
+          </li>
+          <li role="listitem">
+            <span class="reason-no" aria-hidden="true">02</span>
+            <h3>ปริมาณต่อชิ้นคงที่</h3>
+            <p>ทุกชิ้นมี<span class="nowrap">คาเฟอีน</span> 40 มก. และ<span class="nowrap">แอล-ธีอะนีน</span> 60 มก. ให้นับรวมกับกาแฟ ชา หรือ<span class="nowrap">เครื่องดื่ม</span>อื่นในวันนั้นได้เอง แทนการเดาความเข้มของแต่ละแก้ว</p>
+          </li>
+          <li role="listitem">
+            <span class="reason-no" aria-hidden="true">03</span>
+            <h3>เรียบกว่า<span class="nowrap">เครื่องดื่ม</span><span class="nowrap">ชูกำลัง</span></h3>
+            <p>วางไว้เป็นของใช้ประจำวันที่สุภาพและอ่านฉลากได้ ไม่ได้ทำรสหรือภาพให้เสียงดังแบบ<span class="nowrap">เครื่องดื่ม</span><span class="nowrap">ชูกำลัง</span></p>
+          </li>
+          <li role="listitem">
+            <span class="reason-no" aria-hidden="true">04</span>
+            <h3>ส่วนประกอบที่อ่านออก</h3>
+            <p>ในหนึ่งชิ้นมี<span class="nowrap">คาเฟอีน</span> <span class="nowrap">แอล-ธีอะนีน</span> วิตามินบี 6 และวิตามินบี 12 เราบอกสิ่งที่ใส่ และไม่กล่าวอ้างว่าป้องกันหรือรักษาโรค</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section band" id="ingredients" aria-labelledby="ingredients-title">
+      <div class="wrap ingredients-grid">
+        <div>
+          <p class="kicker"><span class="kicker-no">02</span> ส่วนประกอบ</p>
+          <h2 id="ingredients-title">ต่อ 1 ชิ้น มีเท่านี้</h2>
+          <p class="lede section-lede">
+            ตารางนี้ใช้เฉพาะตัวเลขที่มีในข้อมูลผลิตภัณฑ์ชุดนี้
+            ปริมาณวิตามินยังไม่ระบุ จึงไม่ใส่ตัวเลขสมมติ
+          </p>
+          <p class="fine">
+            <span class="nowrap">แอล-ธีอะนีน</span>เป็นกรดอะมิโนที่พบในใบชา
+            <span class="nowrap">คาเฟอีน</span>เป็นสารชนิดเดียวกับที่มีในกาแฟและชา
+            หน้านี้บอกสิ่งที่อยู่ในหนึ่งชิ้นเท่านั้น
+          </p>
+        </div>
+        <div class="spec-card">
+          <table class="spec">
+            <caption class="visually-hidden">ส่วนประกอบต่อ 1 ชิ้น</caption>
+            <thead>
+              <tr>
+                <th scope="col">ส่วนประกอบ</th>
+                <th scope="col">ปริมาณต่อ 1 ชิ้น</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row"><span class="nowrap">คาเฟอีน</span> <span lang="en">Caffeine</span></th>
+                <td>40 มก.</td>
+              </tr>
+              <tr>
+                <th scope="row"><span class="nowrap">แอล-ธีอะนีน</span> <span lang="en">L-theanine</span></th>
+                <td>60 มก.</td>
+              </tr>
+              <tr>
+                <th scope="row">วิตามินบี 6 <span lang="en">Vitamin B6</span></th>
+                <td>มีในสูตร</td>
+              </tr>
+              <tr>
+                <th scope="row">วิตามินบี 12 <span lang="en">Vitamin B12</span></th>
+                <td>มีในสูตร</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="fine">
+            มก. หมายถึงมิลลิกรัม
+            ปริมาณวิตามินบี 6 และบี 12 ต่อชิ้นยังไม่มีในข้อมูลชุดนี้
+            จะระบุบนฉลากเมื่อสูตรสุดท้ายสรุปแล้ว
+            เรื่องน้ำตาลและความหวานก็ยังไม่ระบุเช่นกัน
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <p class="kicker"><span class="kicker-no">03</span> วิธีใช้</p>
+        <h2 id="how-title">เคี้ยวครั้งละชิ้น และนับ<span class="nowrap">คาเฟอีน</span>ทั้งวัน</h2>
+        <div class="how-grid">
+          <div>
+            <h3>วิธีใช้</h3>
+            <ol class="steps" role="list">
+              <li role="listitem">
+                <span class="step-no" aria-hidden="true">01</span>
+                <p>ใช้ 1 ชิ้นต่อครั้ง เมื่ออยากได้ทางเลือกที่มี<span class="nowrap">คาเฟอีน</span>แบบพกพา</p>
+              </li>
+              <li role="listitem">
+                <span class="step-no" aria-hidden="true">02</span>
+                <p>เคี้ยวเหมือน<span class="nowrap">หมากฝรั่ง</span>ทั่วไป แล้วทิ้งเมื่อไม่ต้องการเคี้ยวต่อ</p>
+              </li>
+              <li role="listitem">
+                <span class="step-no" aria-hidden="true">03</span>
+                <p>ก่อนชิ้นถัดไป ให้นับ<span class="nowrap">คาเฟอีน</span>จากกาแฟ ชา <span class="nowrap">เครื่องดื่ม</span><span class="nowrap">ชูกำลัง</span> และชิ้นก่อนหน้าในวันเดียวกัน</p>
+              </li>
+            </ol>
+          </div>
+          <aside class="caution" aria-label="คำเตือน">
+            <h3>คำเตือน</h3>
+            <p class="caution-lead">ผลิตภัณฑ์นี้มี<span class="nowrap">คาเฟอีน</span></p>
+            <ul>
+              <li>ไม่แนะนำสำหรับเด็ก</li>
+              <li>ไม่แนะนำสำหรับสตรี<span class="nowrap">มีครรภ์</span> หรือกำลัง<span class="nowrap">ให้นมบุตร</span></li>
+              <li>ไม่แนะนำสำหรับผู้ที่ไวต่อ<span class="nowrap">คาเฟอีน</span></li>
+              <li>ไม่ควรบริโภคเกินปริมาณที่เหมาะสมต่อวัน</li>
+            </ul>
+            <div class="limit">
+              <p>
+                สำหรับผู้ใหญ่ทั่วไป แนวทางสาธารณะมักอยู่ที่ไม่เกินประมาณ 400 มก. ของ<span class="nowrap">คาเฟอีน</span>ต่อวันจากทุกแหล่งรวมกัน
+                เช่นแนวทางของหน่วยงานความปลอดภัยด้านอาหารยุโรป (EFSA)
+                ผลิตภัณฑ์นี้มี 40 มก. ต่อชิ้น ดังนั้น 10 ชิ้นเท่ากับ 400 มก. หากนับจาก<span class="nowrap">หมากฝรั่ง</span>นี้เพียงอย่างเดียว
+              </p>
+              <p>
+                ถ้าวันนั้นดื่มกาแฟหรือชาอยู่แล้ว ให้ลดจำนวนชิ้นลง
+                ผู้ที่ไวต่อ<span class="nowrap">คาเฟอีน</span>ควรใช้น้อยกว่านี้มาก หรือหลีกเลี่ยง
+                หากมีโรคประจำตัว ใช้ยา หรือไม่แน่ใจ ควรปรึกษาแพทย์หรือเภสัชกรก่อนใช้ผลิตภัณฑ์ที่มี<span class="nowrap">คาเฟอีน</span>
+                นี่เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำส่วนบุคคล
+              </p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-wrap">
+        <p class="kicker"><span class="kicker-no">04</span> คำถาม</p>
+        <h2 id="faq-title">คำถามที่พบบ่อย</h2>
+        <div class="faq">
+          <details>
+            <summary><span>ซื้อได้เมื่อไหร่ และ <abbr title="สำนักงานคณะกรรมการอาหารและยา">อย.</abbr> อนุมัติแล้วหรือยัง</span></summary>
+            <p>ยังซื้อไม่ได้ และยังไม่ได้รับอนุญาตจาก อย. ผลิตภัณฑ์อยู่ระหว่างการพัฒนา หน้านี้มีไว้แนะนำแนวคิดและเปิดทางให้ฝากความสนใจเท่านั้น ยังไม่มีวันวางขาย</p>
+          </details>
+          <details>
+            <summary><span>เหมาะกับใคร และต่างจากกาแฟอย่างไร</span></summary>
+            <p>ตั้งใจไว้ให้นักศึกษา คนทำงานออฟฟิศ และ<span class="nowrap">เกมเมอร์</span>ที่อยากได้<span class="nowrap">คาเฟอีน</span>แบบพกง่าย โดย<span class="nowrap">ไม่ต้อง</span>ชงหรือถือแก้ว แต่ละชิ้นมีปริมาณคงที่ จึงนับรวมกับ<span class="nowrap">เครื่องดื่ม</span>อื่นในวันนั้นได้ ไม่ได้มีไว้แทนคำแนะนำด้านสุขภาพ</p>
+          </details>
+          <details>
+            <summary><span>หนึ่งชิ้นมีอะไรบ้าง และเทียบกับกาแฟได้แค่ไหน</span></summary>
+            <p>ต่อชิ้นมี<span class="nowrap">คาเฟอีน</span> 40 มก. และ<span class="nowrap">แอล-ธีอะนีน</span> 60 มก. รวมทั้งวิตามินบี 6 และบี 12 ซึ่งปริมาณวิตามินยังไม่ระบุในข้อมูลชุดนี้ กาแฟหนึ่งแก้วโดยทั่วไปมี<span class="nowrap">คาเฟอีน</span>ราว 80–100 มก. ดังนั้นหนึ่งชิ้นน้อยกว่าแก้วกาแฟทั่วไปประมาณครึ่งหนึ่ง ทั้งนี้แต่ละแก้วไม่เท่ากัน</p>
+          </details>
+          <details>
+            <summary><span>เด็ก คนตั้งครรภ์ คน<span class="nowrap">ให้นมบุตร</span> หรือคนที่ไวต่อ<span class="nowrap">คาเฟอีน</span> ใช้ได้ไหม</span></summary>
+            <p>ไม่แนะนำสำหรับเด็ก สตรี<span class="nowrap">มีครรภ์</span> สตรี<span class="nowrap">ให้นมบุตร</span> และผู้ที่ไวต่อ<span class="nowrap">คาเฟอีน</span></p>
+          </details>
+          <details>
+            <summary><span>ควรเคี้ยวอย่างไร และวันหนึ่งไม่ควรเกินเท่าไร</span></summary>
+            <p>เคี้ยวครั้งละ 1 ชิ้นเหมือน<span class="nowrap">หมากฝรั่ง</span>ทั่วไป ก่อนชิ้นถัดไปให้นับ<span class="nowrap">คาเฟอีน</span>จากทุกแหล่งในวันนั้น ผู้ใหญ่ทั่วไปมักถูกแนะนำไม่ให้เกินประมาณ 400 มก. ต่อวันจากทุกแหล่ง ซึ่งเท่ากับ 10 ชิ้นของผลิตภัณฑ์นี้หากไม่มี<span class="nowrap">คาเฟอีน</span>จากที่อื่น รายละเอียดอยู่ในส่วนคำเตือน และไม่ใช่คำแนะนำส่วนบุคคล</p>
+          </details>
+          <details>
+            <summary><span>มีน้ำตาลหรือรสใดเป็นพิเศษหรือไม่</span></summary>
+            <p>ยังไม่ระบุในข้อมูลชุดนี้ ทั้งเรื่องน้ำตาล ความหวาน และรส จะแสดงบนฉลากเมื่อสูตรสุดท้ายสรุปแล้ว ตอนนี้จึงไม่บอกว่าปราศจากน้ำตาลหรือรสใด</p>
+          </details>
+          <details>
+            <summary><span>ช่วยรักษาโรคหรืออาการเกี่ยวกับสมาธิหรือไม่</span></summary>
+            <p>ไม่ เราไม่กล่าวอ้างว่าผลิตภัณฑ์นี้วินิจฉัย ป้องกัน หรือรักษาโรคใด ๆ รวมถึงอาการเกี่ยวกับสมาธิ หน้านี้พูดถึงความสะดวกในการพก และชนิดกับปริมาณส่วนประกอบตามที่มีข้อมูลเท่านั้น</p>
+          </details>
+          <details>
+            <summary><span>ปุ่มรอเปิดตัวทำอะไร มีค่าใช้จ่ายไหม</span></summary>
+            <p>ปุ่มจะเปิดโปรแกรมอีเมลในเครื่องของคุณไปยังที่อยู่ตัวอย่าง hello@example.com ไม่มีแบบฟอร์มบนเว็บ ไม่มีผู้ให้บริการฟอร์มภายนอก และไม่มีค่าใช้จ่าย ข้อความยังไม่เข้าคิวอัตโนมัติจนกว่าจะมีคนรับอีเมลนั้น ที่อยู่ผู้รับเปลี่ยนได้ในไฟล์ index.html</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="waitlist" id="waitlist" aria-labelledby="waitlist-title">
+      <div class="wrap waitlist-inner">
+        <p class="kicker kicker-on-dark"><span class="kicker-no">05</span> <span lang="en">Coming soon</span></p>
+        <h2 id="waitlist-title">ฝากความสนใจไว้ก่อนเปิดตัว</h2>
+        <p class="waitlist-lede">
+          ยังไม่มีระบบรายชื่อบนเว็บนี้ การกดปุ่มจะเปิดอีเมลในเครื่องของคุณเท่านั้น
+          ใส่ชื่อและอีเมลที่ติดต่อกลับได้ลงในข้อความ
+        </p>
+        <a class="btn btn-invert" id="waitlist-mail" aria-describedby="waitlist-note" href="mailto:hello@example.com?subject=FOCUS%20%E2%80%94%20%E0%B8%AA%E0%B8%99%E0%B9%83%E0%B8%88%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A3%E0%B8%AD%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B8%A7&amp;body=%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%3A%0A%E0%B8%AD%E0%B8%B5%E0%B9%80%E0%B8%A1%E0%B8%A5%3A%0A">เปิดอีเมลแจ้งความสนใจ</a>
+        <p class="waitlist-note" id="waitlist-note">
+          ที่อยู่ hello@example.com เป็นตัวอย่าง ให้เปลี่ยนก่อนเปิดใช้จริง
+          ไม่มีค่าใช้จ่าย และไม่ได้ส่งข้อมูลไปยังฟอร์มของบุคคลที่สาม
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-brand" translate="no">FOCUS</p>
+        <p class="fine"><span class="nowrap">หมากฝรั่ง</span>ฟังก์ชันสำหรับวันที่ต้องเรียน ทำงาน หรือเล่นเกม ชื่อแบรนด์นี้เป็นชื่อชั่วคราว เปลี่ยนได้ในไฟล์ index.html</p>
+      </div>
+      <nav aria-label="ท้ายหน้า">
+        <ul class="footer-links" role="list">
+          <li role="listitem"><a href="#benefits">เหตุผล</a></li>
+          <li role="listitem"><a href="#ingredients">ส่วนประกอบ</a></li>
+          <li role="listitem"><a href="#how">วิธีใช้และคำเตือน</a></li>
+          <li role="listitem"><a href="#faq">คำถาม</a></li>
+          <li role="listitem"><a href="#waitlist">รอเปิดตัว</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="footer-heading">คำเตือนย่อ</p>
+        <p class="fine">มี<span class="nowrap">คาเฟอีน</span> ไม่แนะนำสำหรับเด็ก สตรี<span class="nowrap">มีครรภ์</span>หรือ<span class="nowrap">ให้นมบุตร</span> และผู้ที่ไวต่อ<span class="nowrap">คาเฟอีน</span> อย่าเกินปริมาณ<span class="nowrap">คาเฟอีน</span>ที่เหมาะสมต่อวัน</p>
+      </div>
+    </div>
+    <div class="wrap footer-base">
+      <p>© 2026 <span translate="no">FOCUS</span></p>
+      <p>อยู่ระหว่างพัฒนา · <abbr title="สำนักงานคณะกรรมการอาหารและยา">อย.</abbr> ยังไม่อนุมัติ · ยังไม่เปิดจำหน่าย</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var button = document.querySelector("[data-nav-toggle]");
+      var nav = document.querySelector("[data-nav]");
+      if (!button || !nav) return;
+
+      function setOpen(open) {
+        nav.classList.toggle("is-open", open);
+        button.setAttribute("aria-expanded", open ? "true" : "false");
+      }
+
+      button.addEventListener("click", function () {
+        setOpen(button.getAttribute("aria-expanded") !== "true");
+      });
+
+      nav.addEventListener("click", function (event) {
+        if (event.target.closest("a")) setOpen(false);
+      });
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") setOpen(false);
+      });
+    })();
+  </script>
+</body>
+</html>
