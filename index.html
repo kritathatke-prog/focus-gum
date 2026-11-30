@@ -148,7 +148,30 @@
         <aside class="specimen" aria-label="ข้อมูลต่อหนึ่งชิ้น">
           <p class="specimen-kicker" lang="en">Functional gum</p>
           <div class="gum-stage" aria-hidden="true">
-            <div class="gum"></div>
+            <svg class="gum-art" viewBox="0 0 280 168" focusable="false">
+              <defs>
+                <linearGradient id="gum-face" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#fffdf8"/>
+                  <stop offset="0.55" stop-color="#f6f1e6"/>
+                  <stop offset="1" stop-color="#e3d7c3"/>
+                </linearGradient>
+                <linearGradient id="gum-back" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#efe6d6"/>
+                  <stop offset="1" stop-color="#d5cbb8"/>
+                </linearGradient>
+                <clipPath id="gum-clip">
+                  <rect x="52" y="50" width="152" height="76" rx="24"/>
+                </clipPath>
+              </defs>
+              <ellipse cx="140" cy="148" rx="84" ry="9" fill="#000" opacity="0.2"/>
+              <rect x="84" y="36" width="146" height="72" rx="22" fill="url(#gum-back)"/>
+              <g clip-path="url(#gum-clip)">
+                <rect x="52" y="50" width="152" height="76" fill="url(#gum-face)"/>
+                <ellipse cx="118" cy="62" rx="78" ry="24" fill="#fff" opacity="0.62"/>
+              </g>
+              <rect x="52" y="50" width="152" height="76" rx="24" fill="none" stroke="#fff" stroke-opacity="0.55"/>
+              <path d="M128 64v48" stroke="#143028" stroke-opacity="0.22" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
           </div>
           <p class="specimen-brand" translate="no">FOCUS</p>
           <p class="specimen-en" lang="en">Per piece</p>
@@ -348,6 +371,7 @@
     </section>
 
     <section class="waitlist" id="waitlist" aria-labelledby="waitlist-title">
+      <p class="waitlist-mark" aria-hidden="true" translate="no">FOCUS</p>
       <div class="wrap waitlist-inner">
         <p class="kicker kicker-on-dark"><span class="kicker-no">05</span> <span lang="en">Coming soon</span></p>
         <h2 id="waitlist-title">ฝากความสนใจไว้ก่อนเปิดตัว</h2>
